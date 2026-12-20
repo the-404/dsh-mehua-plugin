@@ -1,0 +1,50 @@
+{
+  "name": "@local/dsh-meihua",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DSH plugin that registers the meihua skill and a pure-JavaScript MeiHua hexagram casting tool.",
+  "author": "the-404",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/the-404/dsh-mehua-plugin.git"
+  },
+  "homepage": "https://github.com/the-404/dsh-mehua-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/the-404/dsh-mehua-plugin/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "meihua",
+    "divination"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "skill",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

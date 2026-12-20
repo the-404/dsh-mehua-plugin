@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="meihua-hexagram" x1="18" y1="4" x2="18" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AB8F2"/>
+      <stop offset="1" stop-color="#5279D8"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#meihua-hexagram)">
+    <rect x="6" y="4" width="24" height="3" rx="1.5"/>
+    <rect x="6" y="9" width="9.5" height="3" rx="1.5"/>
+    <rect x="20.5" y="9" width="9.5" height="3" rx="1.5"/>
+    <rect x="6" y="14" width="24" height="3" rx="1.5"/>
+    <rect x="6" y="19" width="9.5" height="3" rx="1.5"/>
+    <rect x="20.5" y="19" width="9.5" height="3" rx="1.5"/>
+    <rect x="6" y="24" width="24" height="3" rx="1.5"/>
+    <rect x="6" y="29" width="9.5" height="3" rx="1.5"/>
+    <rect x="20.5" y="29" width="9.5" height="3" rx="1.5"/>
+  </g>
+</svg>

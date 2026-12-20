@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MeiHua divination",
+    "description": "Registers the `meihua` skill and the `meihua_paipan` tool, which turn two integers into a structured 梅花易数 chart (本卦/互卦/变卦, 体用, five-element relations, and hexagram texts) as JSON for the agent to interpret. Pure local JavaScript computation: no model calls, Python, or network access. Only numeric casting is supported; the plugin does not convert time or text to numbers and does not interpret results itself. The skill is registered in each Agent's scope, so it shadows an older user-level `meihua` skill; disabling the plugin restores that skill."
+  }
+}
